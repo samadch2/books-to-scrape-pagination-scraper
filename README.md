@@ -15,6 +15,8 @@ This project demonstrates multi-page scraping, HTML parsing, structured data ext
 - Includes an Excel-formatted output file
 - Handles basic HTTP response checking
 
+books60 p.png
+
 ## Technologies Used
 
 - Python
