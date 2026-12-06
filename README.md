@@ -15,8 +15,6 @@ This project demonstrates multi-page scraping, HTML parsing, structured data ext
 - Includes an Excel-formatted output file
 - Handles basic HTTP response checking
 
-books60 p.png
-
 ## Technologies Used
 
 - Python
@@ -34,7 +32,11 @@ books60 p.png
 | `books_formatted.xlsx` | Formatted Excel dataset |
 | `books60 p.png` | Screenshot of scraping output |
 | `README.md` | Project documentation |
+## Scraping Output
 
+The scraper successfully extracted 60 book titles and prices across 3 pages.
+
+![Books Scraper Output](books60%20p.png)
 ## Installation
 
 Install Python 3 if it is not already installed.
